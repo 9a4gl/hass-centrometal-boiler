@@ -1,0 +1,24 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Standort bereits eingerichtet"
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Bitte versuche es erneut",
+      "invalid_auth": "Ungültige Zugangsdaten",
+      "too_many_requests": "Zu viele Anfragen. Versuche es später erneut.",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "step": {
+      "user": {
+        "description": "Gib deine Zugangsdaten ein. Ein optionales Präfix wird allen neu erstellten Entitäten vorangestellt. So kannst du mehrere Heizkessel unterscheiden.",
+        "data": {
+          "email": "E-Mail-Adresse",
+          "password": "Passwort",
+          "prefix": "Präfix (leer lassen, wenn kein Präfix für alle Entitäten nötig ist)",
+          "product_prefix": "Allen Sensoren den Namen des Heizkessels voranstellen"
+        }
+      }
+    }
+  }
+}
